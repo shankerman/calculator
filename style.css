@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    background:linear-gradient(to right, green, red);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    background-color: black;
+    padding: 20px;
+    justify-content: center;
+    align-content: center;
+    border-radius: 16PX;
+    box-shadow: 18px 14px 18px 3px rgb(218, 186, 186);
+}
+
+.buttons{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4 , 1fr);
+    font-size: 20px;
+}
+
+#zero{
+    grid-column: span 2;
+    width: 100%;
+    border-radius: 40px;
+}
+
+button{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(53, 39, 53);
+    color: white; 
+}
+
+button:hover{
+    background-color: black;
+    transform: scale(1.1);
+    transition: 
+}
+
+.orange{
+    background-color: darkorange;
+}
